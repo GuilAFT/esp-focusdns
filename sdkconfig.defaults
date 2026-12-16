@@ -1,0 +1,29 @@
+CONFIG_IDF_TARGET="esp32s3"
+CONFIG_ESPTOOLPY_FLASHSIZE_16MB=y
+CONFIG_PARTITION_TABLE_CUSTOM=y
+CONFIG_PARTITION_TABLE_CUSTOM_FILENAME="partitions.csv"
+
+# N16R8: the hashed lists live in the octal PSRAM
+CONFIG_SPIRAM=y
+CONFIG_SPIRAM_MODE_OCT=y
+CONFIG_SPIRAM_SPEED_80M=y
+
+# UDP and TCP on two ports, 4 TCP workers with an upstream socket each, the
+# status page and the list downloads
+CONFIG_LWIP_MAX_SOCKETS=24
+# TCP clients waiting for a worker sit in the listen backlog. Connections that
+# don't fit in the accept queue get reset, so it's as big as the backlog.
+CONFIG_LWIP_MAX_ACTIVE_TCP=48
+CONFIG_LWIP_TCP_ACCEPTMBOX_SIZE=32
+CONFIG_LWIP_IP4_REASSEMBLY=y
+# a browser opening a page fires a burst of lookups, 6 queued per socket
+# (the default) drops some of them
+CONFIG_LWIP_UDP_RECVMBOX_SIZE=64
+
+# Bigger receive queues for bursts of lookups (with the defaults, more than
+# ~25 at once start getting dropped). The buffers go to PSRAM.
+CONFIG_SPIRAM_TRY_ALLOCATE_WIFI_LWIP=y
+CONFIG_ESP_WIFI_STATIC_RX_BUFFER_NUM=24
+CONFIG_ESP_WIFI_DYNAMIC_RX_BUFFER_NUM=128
+CONFIG_ESP_WIFI_RX_BA_WIN=16
+CONFIG_LWIP_TCPIP_RECVMBOX_SIZE=64

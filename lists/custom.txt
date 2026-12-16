@@ -1,0 +1,77 @@
+# Blocked from 02:00 to 18:00 Italian time. Each entry also covers its
+# subdomains. Porn isn't here, it's blocked all day from another list.
+
+# video / streaming
+youtube.com
+youtu.be
+yt.be
+youtube-nocookie.com
+youtubekids.com
+ytimg.com
+googlevideo.com
+youtubei.googleapis.com
+youtube.googleapis.com
+twitch.tv
+twitchcdn.net
+ttvnw.net
+jtvnw.net
+kick.com
+netflix.com
+nflxvideo.net
+nflximg.net
+nflxext.com
+nflxso.net
+primevideo.com
+disneyplus.com
+disney-plus.net
+max.com
+hbomax.com
+crunchyroll.com
+pluto.tv
+dailymotion.com
+
+# social (facebook.com stays open, it's used for work)
+reddit.com
+redd.it
+redditmedia.com
+redditstatic.com
+reddituploads.com
+twitter.com
+x.com
+t.co
+twimg.com
+instagram.com
+cdninstagram.com
+fb.com
+fb.watch
+messenger.com
+threads.net
+threads.com
+tiktok.com
+tiktokv.com
+tiktokcdn.com
+tiktokcdn-us.com
+kwai.com
+snapchat.com
+pinterest.com
+pinimg.com
+tumblr.com
+bsky.app
+9gag.com
+
+# news / forums
+news.ycombinator.com
+globo.com
+www.uol.com.br
+noticias.uol.com.br
+esporte.uol.com.br
+folha.uol.com.br
+estadao.com.br
+terra.com.br
+r7.com
+metropoles.com
+ig.com.br
+cnnbrasil.com.br
+
+# every licensed betting site in Brazil lives under .bet.br
+bet.br

@@ -1,0 +1,2 @@
+# Taken out of the focus hours lists (custom.txt and gambling). Only the exact
+# entry, a subdomain of something still on the list stays blocked.

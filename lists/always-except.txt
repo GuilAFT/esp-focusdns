@@ -1,0 +1,10 @@
+# Taken out of the always-blocked lists. Work tools that can't be used to get
+# around the DNS.
+ngrok.com
+ngrok.io
+ngrok.app
+ngrok.dev
+zerotier.com
+ngrok-free.app
+ngrok-free.dev
+ngrok-agent.com

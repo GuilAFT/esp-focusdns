@@ -1,0 +1,42 @@
+menu "focusdns"
+
+config FOCUSDNS_WIFI_SSID
+    string "Wi-Fi SSID"
+
+config FOCUSDNS_WIFI_PASSWORD
+    string "Wi-Fi password"
+
+config FOCUSDNS_STATIC_IP
+    string "Static IP"
+    default ""
+    help
+        The router hands this address out as the DNS server, so it shouldn't
+        change. Leave empty to use DHCP (then reserve the address on the
+        router).
+
+config FOCUSDNS_NETMASK
+    string "Netmask"
+    default "255.255.255.0"
+    depends on FOCUSDNS_STATIC_IP != ""
+
+config FOCUSDNS_GATEWAY
+    string "Gateway"
+    default ""
+    depends on FOCUSDNS_STATIC_IP != ""
+
+config FOCUSDNS_UPSTREAM
+    string "Upstream DNS"
+    default ""
+    help
+        Where allowed queries go. Empty means the gateway. Never the DNS
+        server DHCP hands out: once the router points at us that would be a
+        loop.
+
+config FOCUSDNS_TEST_PORT
+    int "Extra DNS port"
+    default 0
+    help
+        Answers on this port too (UDP and TCP), same rules. Handy for
+        tools/compare.py from a machine that can't reach port 53. 0 is off.
+
+endmenu

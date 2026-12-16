@@ -1,0 +1,29 @@
+# Blocked all day: known DNS-over-HTTPS/TLS providers. Without this a browser
+# can skip the local DNS and ignore everything else.
+cloudflare-dns.com
+one.one.one.one
+dns.google
+dns.google.com
+dns64.dns.google
+quad9.net
+doh.opendns.com
+dns.adguard-dns.com
+unfiltered.adguard-dns.com
+family.adguard-dns.com
+dns.adguard.com
+doh.cleanbrowsing.org
+dns.mullvad.net
+doh.dns.sb
+doh.sb
+dns.controld.com
+freedns.controld.com
+dns.alidns.com
+doh.pub
+
+# the NextDNS resolvers, the dashboard on nextdns.io stays open
+dns.nextdns.io
+anycast.nextdns.io
+dns1.nextdns.io
+dns2.nextdns.io
+edge.nextdns.io
+steering.nextdns.io
