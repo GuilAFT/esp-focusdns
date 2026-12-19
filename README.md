@@ -68,24 +68,3 @@ got before the switch, for as long as those answers' TTL.
 `http://<ip>/` says which mode it's in and how many domains are on each list.
 It's read only.
 
-## Checking it against the laptop
-
-`tools/compare.py` sends the same ~10k queries to both resolvers and diffs
-the answers. The queries use random case and include EDNS, every type above
-and a bit of TCP:
-
-```sh
-tools/compare.py 127.0.0.1:53 192.168.1.250:5300
-```
-
-The laptop's firewall doesn't let normal users send DNS anywhere but
-localhost, so set `FOCUSDNS_TEST_PORT` for this. The two resolvers rarely
-have the same version of the downloaded lists, so names that differ only for
-that reason are counted separately.
-
-## What it doesn't do
-
-The laptop version also locks things down on the machine itself, with a
-firewall, browser policies, Tor and files that can't be changed. None of that
-can be done from a DNS server on the network, so the laptop keeps running its
-own copy.
